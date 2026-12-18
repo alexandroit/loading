@@ -10,9 +10,17 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/loading/)** | **[npm](https://www.npmjs.com/package/@stackline/loading-core)** | **[Issues](https://github.com/alexandroit/loading/issues)** | **[Repository](https://github.com/alexandroit/loading)**
 
-**Current package version:** `1.0.5`
+**Current package version:** `1.0.6`
 
 ---
+
+## What's new in 1.0.6
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- Development and build dependencies moved to fixed releases: `vite` 8.4.4 (CVE-2026-140097).
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 1).
 
 ## Why this package?
 
@@ -22,7 +30,7 @@
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/loading-core@1.0.5` |
+| Package | `@stackline/loading-core@1.0.6` |
 | API target | `See the package-specific API reference` |
 | Supported Node.js | `See supported framework requirements` |
 | License | `MIT` |
